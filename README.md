@@ -37,5 +37,5 @@ PHP · Laravel · Python · Django · MySQL · Redis · JavaScript · Tailwind C
 ## 📫 Let's build something
 Have a role, a product idea or a project that needs a hand? I'd love to hear from you.
 
-- Portfolio: [johannes.com.ng](https://johannes.com.ng)
-- X (Twitter): [@johannesanih](https://x.com/johannesanih)
+- Email: [johannesanih@gmail.com](mailto:johannesanih@gmail.com)
+- WhatsApp: [Message me](https://wa.me/2348130449184?text=Hi%20Johannes%2C%20I%20saw%20your%20GitHub%20and%20I%27d%20like%20to%20discuss%20a%20project%20with%20you.)
